@@ -10,7 +10,7 @@ The robot is built around an Arduino Mega microcontroller, selected for its high
 ## Hardware Components
 - **Microcontroller:** Arduino Mega
 - **Drive System:** Two brushed DC motors (differential drive)
-- **Motor Drivers:** As implemented in code
+- **Motor Drivers:** BTS7960
 - **Sensors:**
   - Four IR sensors for edge (white line) detection
   - Five ultrasonic sensors:
